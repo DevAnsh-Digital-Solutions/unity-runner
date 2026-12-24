@@ -13,6 +13,12 @@ namespace Game.Tests.EditMode
         }
 
         [Test]
+        public void Multiply()
+        {
+            Assert.AreEqual(12, Calc.Multiply(4, 3));
+        }
+
+        [Test]
         public void Subtract()
         {
             Assert.AreEqual(2, Calc.Subtract(5, 3));
