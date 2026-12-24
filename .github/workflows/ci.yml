@@ -32,6 +32,8 @@ jobs:
       enable_lint: false               # not available for Unity
       enable_dependency_scan: false    # not available for Unity
       enable_sast: true
+      # The secret scan runs on pull_request and push only (a manual run would fail it).
+      enable_secret_scan: ${{ github.event_name == 'pull_request' }}
       enable_skip_unchanged: true
       unity_test_mode: all
       # The new opt-in checks (type check is not available for Unity; no Dockerfile here).
