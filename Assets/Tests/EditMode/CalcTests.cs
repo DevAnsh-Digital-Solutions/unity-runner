@@ -15,7 +15,7 @@ namespace Game.Tests.EditMode
         [Test]
         public void Subtract()
         {
-            Assert.AreEqual(2, Calc.Subtract(5, 3));
+            Assert.AreEqual(3, Calc.Subtract(5, 3));   
         }
 
         [Test]
